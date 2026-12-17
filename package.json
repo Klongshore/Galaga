@@ -1,0 +1,11 @@
+{
+  "name": "lanternfall",
+  "version": "1.0.0",
+  "description": "Lanternfall: an original arcade-style fixed shooter for the browser. Plain HTML and JavaScript, no build step.",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "bundle": "node scripts/bundle.js"
+  },
+  "license": "MIT"
+}

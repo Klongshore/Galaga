@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall</title>
+<meta name="claude:search" content="Lanternfall is an original arcade-style fixed shooter played in the browser. You fly a glowing paper lantern along the bottom of a night sky and shoot down swarms of moths that gather in formation and swoop down at you. Shoot hawkmoths to gain firefly wingmates, rescue them from thieving magpies, and score big in moonlit bonus stages. Keyboard, mouse and touch controls.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; height: 100%; background: #05071a; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; touch-action: none; user-select: none; -webkit-user-select: none; }
+  canvas { display: block; background: #070b24; image-rendering: auto; outline: none; }
+</style>
+</head>
+<body>
+<canvas id="game" width="360" height="640" aria-label="Lanternfall game" tabindex="0"></canvas>
+<script src="src/core.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
